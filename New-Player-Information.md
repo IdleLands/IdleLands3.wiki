@@ -7,6 +7,8 @@ At the start, there is very little to do, other than watch your adventurer move 
 
 At the top of the screen you'll see the Overview (where most action happens), Equipment, Map, Achievements, Settings etc.
 
+On the map, you're the adventurer surrounded by a square block.
+
 As the game progresses, you will have choices to make, mostly in the Choice Log (right hand side) in the Overview, but also a few personality choices in Settings.
 
 ## Things You Can Do
@@ -32,12 +34,12 @@ As the game progresses, you will have choices to make, mostly in the Choice Log 
 
 * HP Hit Points - How much damage you can can take before you lose (don't worry, you never really die)
 * MP Mana Points - A resource used to cast spells
-* STR Strength - How good you are at hitting things (mostly if you're a tank class like Fighter and Barbarian)
+* STR Strength - How good you are at hitting things
 * CON Constitution - Increases your HP
 * DEX Dexterity - Helps you hit
 * AGI Agility - How good you are at avoiding getting hit
 * INT Intelligence - Increases your MP and increases spell damage
-* LUK Luck - How lucky you are (in battles, in life)
+* LUK Luck - How often things happen to you (in your Adventure Log). More luck = more events, also, better dodge chance in battle.
 
 ## Full Class List
 [More info here](https://github.com/IdleLands/IdleLands/blob/master/docs/CLASSES.md)
