@@ -1,0 +1,1 @@
+[Equipment Effects](https://github.com/IdleLands/IdleLands/blob/master/docs/EFFECTS.md) (crit, dance, poison etc)
