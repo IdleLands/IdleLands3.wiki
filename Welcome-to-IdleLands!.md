@@ -1,5 +1,3 @@
-Welcome to the IdleLands wiki!  
-
 ## New Players  
 [New Player Information](https://github.com/IdleLands/IdleLands/wiki/New-Player-Information)  
 What is this crazy place called IdleLands? All the basics are covered here.
