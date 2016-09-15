@@ -1,6 +1,6 @@
 ## Other helpful documents about IdleLands
 
-* [Classes](https://github.com/IdleLands/IdleLands/blob/master/docs/CLASSES.md) - What classes are there, how do the different stats affect them  
+* [Classes](https://github.com/IdleLands/IdleLands/blob/master/docs/CLASSES.md) - What classes are there, how do their stats increase each level  
 * [Class Spells](https://github.com/IdleLands/IdleLands/blob/master/docs/SPELLS.md) - What spells are available for each class, and at what level you can get them.  
 * [Equipment Effects](https://github.com/IdleLands/IdleLands/blob/master/docs/EFFECTS.md) - Crit, dance, poison etc  
 
