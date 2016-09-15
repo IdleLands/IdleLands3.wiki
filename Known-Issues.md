@@ -12,7 +12,8 @@ We've been working on this non-stop for the last week. It's VERY tricky (any mul
 
 ### Pets not showing
 This is a problem with our CDN (ie, it's not serving up the latest version of the code). They're working on tracking down & fixing the problem.  
-**Temporary fix:** Try clearing your browser cache, hard-refresh (ctrl-F5) the page, close that page & start with another one.
+**Temporary fix:** Try clearing your browser cache, hard-refresh (ctrl-F5) the page, close that page & start with another one. If you are on Chrome, hit F12 and then right click the refresh button and select clear cache and hard refresh.
+
 
 ***
 
