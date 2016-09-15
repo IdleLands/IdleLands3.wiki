@@ -9,7 +9,9 @@ At the top of the screen you'll see the Overview (where most action happens), Eq
 
 On the map, you're the adventurer surrounded by a square block.
 
-As the game progresses, you will have choices to make, mostly in the Choice Log (right hand side) in the Overview, but also a few personality choices in Settings. The game will only play while you're online (no offline/rest xp).
+As the game progresses, you will have choices to make, mostly in the Choice Log (right hand side) in the Overview, but also a few personality choices in Settings. 
+
+The game will only play while you're online (no offline/rest xp).
 
 ## Things You Can Do
 
