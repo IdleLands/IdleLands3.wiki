@@ -18,9 +18,9 @@ No.
 
 The CDN that hosts the games site is sometimes out of date, in some regions, and it causes problems. 
 
-We're with a reputable CDN (Content Delivery Network - basically, they take stuff that's big, like maps & images, and put it all on servers close to you, so the site loads much faster). They're working on tracking down & fixing the problem.  
+The CDN (Content Delivery Network - basically, they take stuff that's big, like maps & images, and put it all on servers close to you, so the site loads much faster) is working on tracking down & fixing the problem. All we can do is wait for them.  
 
-**Temporary fix:** Try clearing your browser cache, hard-refresh (ctrl-F5) the page, close that page & start with another one. If you are on Chrome, hit F12 and then right click the refresh button and select clear cache and hard refresh. Logging out and then back in again may also help.
+**Temporary fix:** Try clearing your browser cache, hard-refresh (ctrl-F5) the page, close that page & start with another one. If you are on Chrome, hit F12 and then right click the refresh button and select clear cache and hard refresh. Logging out and then back in again may also help. Doing a hard-refresh (windows: ctrl-F5 or mac:command-shift-r) while on url http://idle.land/ may help.
 
 ## Sometimes when I refresh, I see Page Not found, is that normal?
 
