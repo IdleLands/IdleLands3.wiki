@@ -12,22 +12,6 @@ This has improved enormously over the last couple of weeks (we used to get crash
 
 **Temporary fix:** Only patience, sorry
 
-## Sometimes my Pet tab is gone, is that normal?
-
-No.
-
-The CDN that hosts the games site is sometimes out of date, in some regions, and it causes problems. 
-
-The CDN (Content Delivery Network - basically, they take stuff that's big, like maps & images, and put it all on servers close to you, so the site loads much faster) is working on tracking down & fixing the problem. All we can do is wait for them.  
-
-**Temporary fix:** Try clearing your browser cache, hard-refresh (ctrl-F5) the page, close that page & start with another one. If you are on Chrome, hit F12 and then right click the refresh button and select clear cache and hard refresh. Logging out and then back in again may also help. Doing a hard-refresh (windows: ctrl-F5 or mac:command-shift-r) while on url http://idle.land/ may help.
-
-## Sometimes when I refresh, I see Page Not found, is that normal?
-
-No.
-
-Another CDN issue that will hopefully be hammered out over time. Just go to http://idle.land and log in again.
-
 ## My connection sometimes disappears, or the game stops. Why?
 
 We're still fine tuning connection handling, particularly when things are busy.
@@ -40,7 +24,6 @@ We've been working on this non-stop for the last week. It's VERY tricky (any mul
 # What we're working on
 
 * Server stability
-* CDN issues
 * Fixing the startup time to be faster (making deploys/updates better)
 * Connection issues
 
