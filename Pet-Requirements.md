@@ -113,3 +113,100 @@ The requirements may include:
 * Step on water tiles 300,000 times
 * Step on swamp tiles 5,000 times
 * Step on acid tiles 100 times
+
+-----
+
+## Spellbook
+
+### Statistics
+* Inflict poison 100 times
+* Inflict vampire 100 times
+* Inflict shatter 100 times
+* Inflict venom 100 times
+* Inflict prone 100 times
+* Cast 100 fire spells
+* Cast 100 ice spells
+* Cast 100 thunder spells
+* Cast 100 energy spells
+
+### Collectibles
+* Norkian Spellbook
+* Jar of Magic Dust
+
+### Bosses
+* Lich Brother of Anger
+* Lich Brother of Death
+* Lich Brother of Fear
+* Lich Brother of Decay
+* Lich Brother of Insanity
+* The Lich Lord
+
+-----
+
+## Ghostly Sword
+
+### Statistics
+* Inflict 50 critical hits
+* Cast 3,000 physical spells
+* Kill 300 monster (PvE) enemies
+
+### Collectibles
+* Orcish Blade
+* Pretty Cool Looking Dagger
+* Shattered Shortsword
+* Smashed Mace
+
+### Bosses
+* Cloud Giant
+* Ghostly Pirate Captain
+* Goblin Lord
+* King Minotaur
+* Lord Waxington
+* Warden of Norkos
+* Maelian Ninja Master
+* Smasher
+* Slicer
+* Fire Giant
+
+### Achievements
+* Unstoppable (tier 6)
+
+-----
+
+## Ghostly Shield
+
+### Statistics
+* Be critically hit 50 times
+* Dodge 500 attacks
+* Be missed 500 times
+* Use 3,000 physical spells
+
+### Collectibles
+* Black Shroud
+* Guardian Fragment
+* Norkian Buckler
+
+### Bosses
+* Basilisk
+* Necromancer Guardian
+* Mage Guardian
+* Fighter Guardian
+* Generalist Guardian
+* Cleric Guardian
+* Guardian Lord
+
+### Achievements
+* Sponge (tier 6)
+
+-----
+
+## Digipet
+
+### Collectibles
+* Giant Sized Flask
+* Vial of Liquid Fate
+
+### Achievements
+* Digital Magician (tier 1)
+* Fateful (tier 1)
+* Classfluid (tier 1)
