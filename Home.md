@@ -9,7 +9,7 @@ What is this crazy place called IdleLands? All the basics are covered here.
 How to get around IdleLands... once you can drink (No, really).
 
 ## How To Get A Pet (or all of them!)  
-[Pet Requirements](https://github.com/IdleLands/IdleLands/wiki/Pet-Requirements)  
+[Pet Information](https://github.com/IdleLands/IdleLands/blob/master/docs/PETS.md)  
 Pets are super cool. They can help you get loot, win battles, and more. What do you have to do to get them?
 
 ## Classes  
