@@ -34,30 +34,32 @@ The game will only play while you're online (no offline/rest xp).
 
 ## How Stats Are Used
 
-* HP Hit Points - How much damage you can can take before you lose (don't worry, you never really die)
+* HP Hit Points - How much damage you can can take before you die (don't worry, you come back to life when the fight's over)
 * MP Mana Points - A resource used to cast spells
-* STR Strength - How good you are at hitting things
+* STR Strength - Increases the accuracy and damage of your basic attack
 * CON Constitution - Increases your HP
-* DEX Dexterity - Helps you hit
-* AGI Agility - How good you are at avoiding getting hit
-* INT Intelligence - Increases your MP and increases spell damage
-* LUK Luck - How often things happen to you (in your Adventure Log). More luck = more events, also, better dodge chance in battle.
+* DEX Dexterity - Increases accuracy of your basic attack
+* AGI Agility - Decides turn order in combat and increases dodge chance
+* INT Intelligence - Increases your MP
+* LUK Luck - More luk means more frequent events, better items, and slightly higher dodge chance
+
+All classes have their own special uses for one or more of these stats. For instance, archers benefit greatly from DEX. Most of their damaging spells scale with it, and it increases their HP.
 
 ## Full Class List
 [More info here](https://github.com/IdleLands/IdleLands/blob/master/docs/CLASSES.md)
 
-* Archer - DEX increases MP & HP, CON increases HP
-* Barbarian - STR & CON increase HP
-* Bard - CON increases HP, INT increases MP
-* Bitomancer - CON increases HP
-* Cleric - CON increases HP, INT increases MP
-* Fighter - CON increases HP, INT & STR increase MP
-* Generalist - CON increases HP, INT increases MP
-* Jester - LUK increases HP & MP
-* Mage - CON increases HP, INT increases MP
-* MagicalMonster - CON increases HP, INT increases MP
-* Monster - CON increases HP
-* Necromancer - CON increases HP, INT increases MP
-* Pirate - STR & CON increase HP, INT increases MP
-* Rogue - DEX & CON increase HP, DEX increases MP
-* SandwichArtist - CON increases HP, INT increases MP
+* Archer - DEX
+* Barbarian - STR
+* Bard - No main stat
+* Bitomancer - INT
+* Cleric - INT
+* Fighter - STR/CON
+* Generalist - STR/DEX
+* Jester - LUK
+* Mage - INT
+* MagicalMonster - No main stat
+* Monster - STR/CON
+* Necromancer - INT
+* Pirate - STR/CON
+* Rogue - STR/DEX
+* SandwichArtist - DEX/INT
