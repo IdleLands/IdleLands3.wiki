@@ -22,10 +22,6 @@ What spells are available for each class, and at what level? Which stats affect 
 [Equipment Effects](https://github.com/IdleLands/IdleLands/blob/master/docs/EFFECTS.md)  
 When you're offered an item that has dance, crit, aegis etc, what does that mean? 
 
-## Known Problems
-[Current Problems That Are Being Worked On](https://github.com/IdleLands/IdleLands/wiki/Known-Problems)  
-These are things we're painfully aware of, that may be affecting you, that we ARE working on, right this minute.
-
 ## API  
 [IdleLands API](https://github.com/IdleLands/IdleLands/blob/master/docs/API.md)  
 Extra for experts. If you want to connect to IdleLands via your own client.
