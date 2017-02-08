@@ -45,21 +45,5 @@ The game will only play while you're online (no offline/rest xp).
 
 All classes have their own special uses for one or more of these stats. For instance, archers benefit greatly from DEX. Most of their damaging spells scale with it, and it increases their HP.
 
-## Full Class List
-[More info here](https://github.com/IdleLands/IdleLands/blob/master/docs/CLASSES.md)
-
-* Archer - DEX
-* Barbarian - STR
-* Bard - No main stat
-* Bitomancer - INT
-* Cleric - INT
-* Fighter - STR/CON
-* Generalist - STR/DEX
-* Jester - LUK
-* Mage - INT
-* MagicalMonster - No main stat
-* Monster - STR/CON
-* Necromancer - INT
-* Pirate - STR/CON
-* Rogue - STR/DEX
-* SandwichArtist - DEX/INT
+## Got More Questions?
+Check out the [FAQ](https://github.com/IdleLands/IdleLands/wiki/FAQ).
