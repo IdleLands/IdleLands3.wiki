@@ -4,6 +4,20 @@
 **A**: There are a lot of things that can affect your stats, such as your class, current festivals, and buffs you may have. Relax, it's probably correct!
 
 
+**Q**: I hear people talking about parties. That's a group, right? How do I get in one of those?
+
+**A**: It will happen completely randomly after you hit level 10! Completely random, I say!
+
+
+**Q**: I lost a fight with some dude and then stole his item in the next few minutes, how does that work? Didn't I die?
+
+**A**: Yes, sir, you died. Then you were revived immediately, and granted the wonderful chance to pilfer that person fine head-resting-clothes. Events generally do not influence each other, so you can be best friends in one event, and then mortal enemies in the next. They're completely independent!
+
+**Q**: What's a pers-on-a-li-tee? I don't have any, but people keep talking about Seeking Greed and being Camping Explorers. Help?
+
+**A**: Well, personalities are one of the few ways you can tell your adventurer how to behave. Personalities include things like "don't go down stairs, ever!" and "stand completely still until the end of time!" but also more mild, passive things like gaining XP and Gold at different rates.
+
+
 **Q**: I have a negative stat, now I can't do anything, right?
 
 **A**: Wrong! Your negative stats are actually treated as a value of 1. The website shows you your totals, not actual values.
