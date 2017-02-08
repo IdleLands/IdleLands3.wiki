@@ -13,7 +13,7 @@
 
 **A**: Yes, sir, you died. Then you were revived immediately, and granted the wonderful chance to pilfer that person fine head-resting-clothes. Events generally do not influence each other, so you can be best friends in one event, and then mortal enemies in the next. They're completely independent!
 
-**Q**: What's a pers-on-a-li-tee? I don't have any, but people keep talking about Seeking Greed and being Camping Explorers. Help?
+**Q**: What's a pers-on-a-li-tee? I don't have any, but people keep talking about being Greedy and Camping. I thought that only happened in FPS games, what did I get myself into?
 
 **A**: Well, personalities are one of the few ways you can tell your adventurer how to behave. Personalities include things like "don't go down stairs, ever!" and "stand completely still until the end of time!" but also more mild, passive things like gaining XP and Gold at different rates.
 
