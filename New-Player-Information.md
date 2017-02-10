@@ -20,6 +20,7 @@ The game will only play while you're online (no offline/rest xp).
 * Mostly, you will occasionally receive new gear. You don't have to wear this, if it doesn't suit your taste/class
 * Under Settings, later on you will be able to choose Personalities (as you gain them). These will give you options like "gain more XP and less gold" or "Don't go down stairs" etc. These will affect how your adventurer behaves.
 * Much later on you will be able to assign yourself a title, such as "the Effective" or "the Golden Child". You can see more of these titles on the other players in Chat.
+* You can buy pets, which can find you equipment and fight for you. This is a good idea!
 
 ## Things That Can Happen
 
