@@ -10,5 +10,6 @@ The other perks are as follows:
 * Larger choice log
 * Higher item stat caps
 * A donator-only pet
+* 500 ILP
 
 Thanks in advance! Every bit helps.
