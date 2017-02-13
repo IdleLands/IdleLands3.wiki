@@ -51,3 +51,8 @@
 **Q**: Hey, why do I have something like poison(-1) or, really, any negative special effect? What does this do?
 
 **A**: All this does is reduce the chance for that effect to trigger for you. If you have -1 poison, it will never trigger. If you have an item with +1 poison and -1 poison on another, it will still never trigger. If you have a net total greater than 0, though, it will trigger!
+
+
+**Q**: I have a pet... uh, a pet rock? What? Why would that _ever_ be useful?
+
+**A**: So you do. Despite your initial observations, your Pet Rock is actually fabulous. If you upgrade it, it can find you items (and earn you gold), help you fight in combat, and do all sorts of tricks. Okay, maybe not that last one, but I digress. Pets are very useful!
