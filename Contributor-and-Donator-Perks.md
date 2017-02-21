@@ -6,10 +6,10 @@ The other perks are as follows:
 
 * Donator achievement, title, and a pet attribute
 * In-game cost reductions for merchants, enchants, and possibly more.
-* Larger adventure log
-* Larger choice log
-* Higher item stat caps
-* A donator-only pet
+* Larger adventure log (+25 spaces)
+* Larger choice log (+10 choices)
+* Higher item stat caps (+100% max)
+* A donator-only pet (Golden Floating Broom)
 * 1000 ILP
 
 Thanks in advance! Every bit helps.
