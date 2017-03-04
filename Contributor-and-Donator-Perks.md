@@ -10,6 +10,6 @@ The other perks are as follows:
 * Larger choice log (+10 choices)
 * Higher item stat caps (+100% max)
 * A donator-only pet (Golden Floating Broom)
-* 1000 ILP
+* 1000 ILP (awarded at next login)
 
 Thanks in advance! Every bit helps.
