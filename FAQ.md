@@ -56,3 +56,15 @@
 **Q**: I have a pet... uh, a pet rock? What? Why would that _ever_ be useful?
 
 **A**: So you do. Despite your initial observations, your Pet Rock is actually fabulous. If you upgrade it, it can find you items (and earn you gold), help you fight in combat, and do all sorts of tricks. Okay, maybe not that last one, but I digress. Pets are very useful!
+
+**Q**: So I can choose to leave my party, or... I can choose to leave my party?
+
+**A**: Yep! If someone wants to actively leave their party, they can. Otherwise, choices will sometimes pop up to prompt the more idle players (and get taken care of with Affirmer/Denier accordingly).
+
+**Q**: Why would I ever want to turn SharpEye off? It seems so useful.
+
+**A**: Well, sometimes you have very good gear for a fighter class, but not very good gear for a mage class. It can be exceedingly tough to find items for a different class over that particular threshold, so you can turn SharpEye off to find more items that might fit better, even though they're _technically_ worse (ie, lesser score).
+
+**Q**: Switcheroo! Why? Why did you do this to me?!
+
+**A**: Well, you can thank RNGesus for that. No, really, though - these aren't so bad! I can hear your angry thoughts. Give it a second... 1... 2... okay. So here's why they can be good: Suppose you have an item that gives 20k dex, but you're a Mage. 20k dex is completely useless (mostly). So, now you have -20k dex and probably a really bad item score. That is _not_ bad! Now your item has room to grow via blessings and other bonuses (since items _do_ have a hard cap on the % improvement they can be at), which means your item can turn into something much better and more relevant than it was before.
