@@ -8,6 +8,8 @@ As I stated, not all bugs will be applicable for a bounty (but please report the
 * Allows you to do something you _really should not be able to do_. For example, buying negative ILP.
 * Is hard to track down or reproduce reliably.
 
-Interested? Great. For current bug bounties, please [check out this list of bugs](https://github.com/IdleLands/IdleLands/labels/bug%20bounty). 
+Interested? Great. For current bug bounties, please [check out this list of bugs](https://github.com/IdleLands/IdleLands/labels/bug%20bounty).
+
+If you're a developer and successfully fix a normal bug issue, I'm happy to negotiate a bug bounty for those as well!
 
 Thanks, and happy hunting!
