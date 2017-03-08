@@ -5,7 +5,7 @@ In a way, you don't. There are many idle games. This one is VERY idle.
 
 At the start, there is very little to do, other than watch your adventurer move around the map, and talk in Chat (we're very friendly, don't be afraid). That's ok, it picks up pretty quickly.
 
-At the top of the screen you'll see the Overview (where most action happens), Equipment, Map, Achievements, Settings etc.
+On the left of the screen you'll see the Overview (where most action happens), Equipment, Map, Achievements, Settings etc.
 
 On the map, you're the adventurer surrounded by a square block.
 
