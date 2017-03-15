@@ -1,3 +1,7 @@
+**Q: What is my max item score? What for? How does it go up?**
+
+**A**: You can increase it primarily by leveling up. There are some auxiliary methods of leveling it up such as getting achievements like Drunk, Camper, Party Member, etc, but the best way to make it go up is to level up.
+
 
 **Q: My stats don't make sense! Why do the equipment numbers not match up with my actual stat numbers?**
 
