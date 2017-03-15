@@ -72,3 +72,12 @@
 **Q: Switcheroo! Why? Why did you do this to me?!**
 
 **A**: Well, you can thank RNGesus for that. No, really, though - these aren't so bad! I can hear your angry thoughts. Give it a second... 1... 2... okay. So here's why they can be good: Suppose you have an item that gives 20k dex, but you're a Mage. 20k dex is completely useless (mostly). So, now you have -20k dex and probably a really bad item score. That is _not_ bad! Now your item has room to grow via blessings and other bonuses (since items _do_ have a hard cap on the % improvement they can be at), which means your item can turn into something much better and more relevant than it was before.
+
+
+**Q: What is this "sentimentality" and why am I attached to my item?**
+
+**A**: Sentimentality simply increases the score for your item. Nothing more.
+
+**Q: Well why would anyone want that? It's useless, isn't it?**
+
+**A**: Yes and no. Sentimentality allows your item to have a max higher percentage than it normally would _if the item comes with sentimentality_. So, suppose you have an item with 1000 base score, but with +5000 sentimentality (which makes it 6k). 300% is the max item % you can get. 300% of 1000 is 3000, but 300% of 6000 is 18000, which obviously lends itself to having much higher caps and much more enchantability. That said, if you get enchanted with sentimentality - well, that sucks.
