@@ -9,3 +9,5 @@ If you're just starting out, you'll be in Norkos. You'll want to choose a base s
 When you've chosen a base, you can start building Buildings in it! First and foremost, you need to build a Guild Hall. That's what keeps it running, and that's the backbone of your guild. No Building can be higher-leveled than the Guild Hall, and a Guild Hall must be present to build any other Buildings.
 
 Once you've built a Guild Hall, you can build anything else you want. Bear in mind, future updates will likely bring more Buildings, but there are a good amount of them to mess with for now. Some Buildings have properties you can change, such as what buff they give, or the name of the NPC they have. 
+
+You can see a current list of buildings [starting here](https://github.com/IdleLands/IdleLands/blob/master/docs/GUILDS.md#academy).
