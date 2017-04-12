@@ -61,13 +61,16 @@
 
 **A**: So you do. Despite your initial observations, your Pet Rock is actually fabulous. If you upgrade it, it can find you items (and earn you gold), help you fight in combat, and do all sorts of tricks. Okay, maybe not that last one, but I digress. Pets are very useful!
 
+
 **Q: So I can choose to leave my party, or... I can choose to leave my party?**
 
 **A**: Yep! If someone wants to actively leave their party, they can. Otherwise, choices will sometimes pop up to prompt the more idle players (and get taken care of with Affirmer/Denier accordingly).
 
+
 **Q: Why would I ever want to turn SharpEye off? It seems so useful.**
 
 **A**: Well, sometimes you have very good gear for a fighter class, but not very good gear for a mage class. It can be exceedingly tough to find items for a different class over that particular threshold, so you can turn SharpEye off to find more items that might fit better, even though they're _technically_ worse (ie, lesser score).
+
 
 **Q: Switcheroo! Why? Why did you do this to me?!**
 
@@ -78,6 +81,11 @@
 
 **A**: Sentimentality simply increases the score for your item. Nothing more.
 
+
 **Q: Well why would anyone want that? It's useless, isn't it?**
 
 **A**: Yes and no. Sentimentality allows your item to have a max higher percentage than it normally would _if the item comes with sentimentality_. So, suppose you have an item with 1000 base score, but with +5000 sentimentality (which makes it 6k). 300% is the max item % you can get. 300% of 1000 is 3000, but 300% of 6000 is 18000, which obviously lends itself to having much higher caps and much more enchantability. That said, if you get enchanted with sentimentality - well, that sucks.
+
+**Q: Hey, can we like, have a party chat?**
+
+**A**: No. Parties are often too short-lived to make a chat just for your party useful. There are chats for permanent things, like the game (General chat) and your guild (Guild chat).
