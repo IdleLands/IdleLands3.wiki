@@ -2,6 +2,8 @@ Welcome to Guilds and Guild Bases!
 
 There are a lot of things that would probably be good to know about them, such as how they work, what they do, etc, so here's an overview!
 
+The first and **most important thing** is that guilds are intended to be a group activity. A one-person guild is not going to go very far at all, and that is _intentional_.
+
 In your Guild menu, you're able to select a Guild Base (one for each town). They all have pros and cons. You can see a list of their base statistics [here](https://github.com/IdleLands/IdleLands/blob/master/docs/GUILDS.md#frigri-base). The prime difference is the number of plots each base has. You can [also see what they look like](http://imgur.com/a/DpCm7).
 
 If you're just starting out, you'll be in Norkos. You'll want to choose a base sooner rather than later, as moving can prove to be somewhat expensive.
