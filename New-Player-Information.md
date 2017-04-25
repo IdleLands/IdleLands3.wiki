@@ -15,7 +15,7 @@ The game will only play while you're online (no offline/rest xp).
 
 ## Things You Can Do
 
-* You will randomly join parties with up to 3 other players. You'll be able to choose to leave these parties
+* You will randomly join parties with up to 3 other players (starting at level 10). You'll be able to choose to leave these parties
 * You will occasionally be offered a new class
 * Mostly, you will occasionally receive new gear. You don't have to wear this, if it doesn't suit your taste/class
 * Under Settings, later on you will be able to choose Personalities (as you gain them). These will give you options like "gain more XP and less gold" or "Don't go down stairs" etc. These will affect how your adventurer behaves.
