@@ -29,6 +29,8 @@ New statistics are recorded when you ascend:
 
 Feeling competitive? Ascension statistics are categories on the [leaderboard!](http://global.idle.land/leaderboard)
 
+See all the ascension only locations listed [here](https://github.com/IdleLands/IdleLands/wiki/Ascension-Maps-and-Locations).
+
 **Ascension FAQs:**
 
 **Q: Is there a way to bring an item with me when I ascend?**
