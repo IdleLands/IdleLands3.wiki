@@ -66,7 +66,7 @@
 **A**: So you do. Despite your initial observations, your Pet Rock is actually fabulous. If you upgrade it, it can find you items (and earn you gold), help you fight in combat, and do all sorts of tricks. Okay, maybe not that last one, but I digress. Pets are very useful!
 
 
-**Q: So... my pet isn't leveling up anymore, but it's at the max level?**
+**Q: So... my pet isn't leveling up anymore, but it's not at the max level?**
 
 **A**: As it turns out, pets are _so_ loyal to you that they will make no attempt to pass you up. You have to level up before they can do so.
 
