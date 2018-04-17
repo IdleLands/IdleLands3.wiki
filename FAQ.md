@@ -68,7 +68,7 @@
 
 **Q: So... my pet isn't leveling up anymore, but it's at the max level?**
 
-**A: As it turns out, pets are _so_ loyal to you that they will make no attempt to pass you up. You have to level up before they can do so.**
+**A**: As it turns out, pets are _so_ loyal to you that they will make no attempt to pass you up. You have to level up before they can do so.
 
 
 **Q: So I can choose to leave my party, or... I can choose to leave my party?**
