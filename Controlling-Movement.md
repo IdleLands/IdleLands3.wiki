@@ -30,8 +30,6 @@ There are some definite tricks -
 
 * Enabling Drunk when you're in the middle of a large area of space gives your adventurer room to randomly wobble around for a bit before heading off in the right direction.
 
-* Drunk has a slightly stronger likelihood to go backwards than forwards.
-
 You'll learn the likely directions your adventurer will pick when they do hit an obstacle, depending on the direction of walk, and size & shape of the obstacle. If your adventurer is heading towards a wall on an angle, they'll *probably* slide along it in the same direction. Mostly. Maybe.
 
 If you're walking straight into a wall, but you want to go back/left or back/right, it's best to turn Drunk on. Otherwise you'll probably just follow the wall in much the same direction.
